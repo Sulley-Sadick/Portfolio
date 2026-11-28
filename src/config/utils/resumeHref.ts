@@ -1,6 +1,6 @@
 import { publicAssetPath } from "../../shared/utils/publicAssetPath";
 
-const DEFAULT_RESUME_FILE = "resume/Sulley-Sadick-Resume.pdf";
+const DEFAULT_RESUME_FILE = "resume/Sulley_Sadick_Resume.pdf";
 
 /** Resume PDF href for the current deploy base (avoids /Portfolio/Portfolio/...). */
 export function resolveResumeHref(envValue: string | undefined): string {

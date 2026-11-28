@@ -92,7 +92,7 @@ Copy `.env.example` to `.env` and fill in values:
 | `VITE_INSTAGRAM_LINK` | No† | Instagram URL |
 | `VITE_FACEBOOK_LINK` | No† | Facebook URL |
 | `VITE_PHONE_NUMBER` | No† | Display / tel contact |
-| `VITE_RESUME_LINK` | No | Path under `public/` or full URL; default `resume/Sulley-Sadick-Resume.pdf` |
+| `VITE_RESUME_LINK` | No | Path under `public/` or full URL; default `resume/Sulley_Sadick_Resume.pdf` |
 | `VITE_SUPABASE_URL` | No‡ | Supabase project URL |
 | `VITE_SUPABASE_PUBLISHER_KEY` | No‡ | Supabase anon/publishable key |
 | `VITE_SERVER_URI` | No | Defaults to `VITE_APP_URL` (or the canonical fallback) |

@@ -16,6 +16,11 @@ const ContactPage = lazyNamed(
   "ContactPage",
 );
 
+const ResumePage = lazyNamed(
+  () => import("./pages/resume/ResumePage"),
+  "ResumePage",
+);
+
 export function App() {
   return (
     <Routes>
@@ -34,6 +39,14 @@ export function App() {
           element={
             <Suspense fallback={<PageFallback />}>
               <ContactPage />
+            </Suspense>
+          }
+        />
+        <Route
+          path="resume"
+          element={
+            <Suspense fallback={null}>
+              <ResumePage />
             </Suspense>
           }
         />
