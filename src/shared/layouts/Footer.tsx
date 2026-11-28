@@ -138,7 +138,7 @@ function Services() {
 }
 
 const RESOURCES: FooterRouteLink[] = [
-  { title: "Resume", path: routes.resume },
+  { title: "Resume", path: developer.resume },
 ];
 
 function Resources() {
@@ -151,6 +151,8 @@ function Resources() {
           <li key={resource.title}>
             <Link
               href={resource.path}
+              target="_blank"
+              rel="noreferrer noopener"
               className="text-neutral-secondary hover:text-white hover:underline hover:decoration-white"
               pad="none"
             >

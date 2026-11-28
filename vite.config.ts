@@ -152,7 +152,7 @@ function spaRouteHtmlPlugin(siteUrl: string, ogImage: string): Plugin {
         patchHtmlForRoute(baseHtml, BUILD_PAGE_SEO.home, siteRoot, ogImage),
       );
 
-      for (const key of ["about", "contact", "resume"] as const) {
+      for (const key of ["about", "contact"] as const) {
         const page = BUILD_PAGE_SEO[key];
         const html = patchHtmlForRoute(baseHtml, page, siteRoot, ogImage);
         const dir = path.join(distDir, key);
