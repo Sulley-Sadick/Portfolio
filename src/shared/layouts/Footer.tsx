@@ -138,7 +138,7 @@ function Services() {
 }
 
 const RESOURCES: FooterRouteLink[] = [
-  { title: "Resume", path: developer.resume },
+  { title: "Resume", path: routes.resume },
 ];
 
 function Resources() {

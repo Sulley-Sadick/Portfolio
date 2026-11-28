@@ -24,4 +24,10 @@ export const BUILD_PAGE_SEO = {
     description:
       "Get in touch with Sulley Sadick for freelance front-end work, collaborations, or opportunities. Email, WhatsApp, and social links.",
   },
+  resume: {
+    path: "/resume",
+    title: "Sadick Sulley | Resume",
+    description:
+      "Resume of Sadick Sulley — software development, front-end projects, and professional experience.",
+  },
 } as const;
